@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "survivaldebugstick:item/debug_stick"
+  }
+}
