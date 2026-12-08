@@ -2,7 +2,7 @@
 
 Adds a craftable debug stick that works in survival and creative. Left-click a block to pick a property, right-click to change its value; sneak to go backwards. Requires Fabric API.
 
-Fabric mod for **Minecraft Java 26.4** (this branch is built against **26.4-pre-3**), version **1.2.0+26.4-pre3**. The 26.2 version (1.1.2) is on the `main` branch.
+Fabric mod for **Minecraft Java 26.4** (this branch is built against the **26.4** release), version **1.2.0**. The 26.2 version (1.1.2) is on the `main` branch.
 
 > This feature is also part of [ZanPro's Enhanced Core](https://github.com/ZanPro12/ZanProsEnhancedCore). Don't install both.
 
